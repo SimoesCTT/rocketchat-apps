@@ -1,0 +1,14 @@
+{
+  "watchtower_cmd_desc": "Linux server health alerts: disk, memory, load and failed services via a secret-authenticated webhook.",
+  "watchtower_cmd_params": "/watchtower status | /watchtower test | /watchtower help",
+  "watchtower_webhook_secret_label": "Webhook secret",
+  "watchtower_webhook_secret_desc": "Shared secret required in the X-Watchtower-Secret header. Webhook is disabled until set.",
+  "watchtower_alert_room_label": "Alert room",
+  "watchtower_alert_room_desc": "Room id or name for health alerts.",
+  "watchtower_disk_threshold_label": "Disk threshold %",
+  "watchtower_disk_threshold_desc": "Alert at or above this disk usage percent.",
+  "watchtower_memory_threshold_label": "Memory threshold %",
+  "watchtower_memory_threshold_desc": "Alert at or above this memory usage percent.",
+  "watchtower_load_threshold_label": "Load threshold",
+  "watchtower_load_threshold_desc": "Alert when load1 per CPU (or raw load1) reaches this."
+}

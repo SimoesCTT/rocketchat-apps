@@ -1,0 +1,12 @@
+{
+  "riemann_cmd_desc": "Metric anomaly alerts for ops channels: EWMA residual detection over a secret-authenticated webhook.",
+  "riemann_cmd_params": "/riemann status | /riemann test | /riemann help",
+  "riemann_webhook_secret_label": "Webhook secret",
+  "riemann_webhook_secret_desc": "Shared secret required in the X-Riemann-Secret header. Webhook is disabled until set.",
+  "riemann_alert_room_label": "Alert room",
+  "riemann_alert_room_desc": "Room id or name for alerts (app user must be able to post there). Payloads may override with room_id.",
+  "riemann_z_threshold_label": "Z-score threshold",
+  "riemann_z_threshold_desc": "Alert when |residual| exceeds this many standard deviations after warmup.",
+  "riemann_min_residual_label": "Minimum residual",
+  "riemann_min_residual_desc": "Ignore anomalies whose absolute residual is below this value."
+}

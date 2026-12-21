@@ -1,0 +1,10 @@
+{
+  "constantine_cmd_desc": "Read-only robot fleet status and fault alerts. Never controls a robot; safety interlocks stay on the robot.",
+  "constantine_cmd_params": "/constantine status | /constantine test | /constantine help",
+  "constantine_webhook_secret_label": "Webhook secret",
+  "constantine_webhook_secret_desc": "Shared secret required in the X-Constantine-Secret header. Webhook is disabled until set.",
+  "constantine_alert_room_label": "Alert room",
+  "constantine_alert_room_desc": "Room id or name for fault alerts.",
+  "constantine_battery_low_label": "Low battery threshold %",
+  "constantine_battery_low_desc": "Alert at or below this battery percent (unless charging)."
+}

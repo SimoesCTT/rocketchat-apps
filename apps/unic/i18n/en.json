@@ -1,0 +1,4 @@
+{
+  "unic_cmd_desc": "Check Uni language snippets in-channel (static, check-only; Rocket.Chat Apps cannot execute host binaries).",
+  "unic_cmd_params": "/unic check <code> | /unic help"
+}

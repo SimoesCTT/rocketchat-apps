@@ -1,0 +1,4 @@
+{
+  "ferrilint_cmd_desc": "Audit RPM spec files in-channel: permissions, scriptlets, hardening flags and packaging hygiene.",
+  "ferrilint_cmd_params": "/ferrilint audit <spec text> | /ferrilint help"
+}

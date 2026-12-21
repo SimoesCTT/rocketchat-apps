@@ -1,0 +1,35 @@
+{
+  "id": "91934557-0227-4bac-b5b4-8cedde065924",
+  "name": "Riemann",
+  "nameSlug": "simoesctt-riemann",
+  "version": "0.1.0",
+  "requiredApiVersion": "^1.69.0",
+  "description": "Metric anomaly alerts for ops channels: EWMA residual detection over a secret-authenticated webhook.",
+  "author": {
+    "name": "Americo Simoes (SimoesCTT)",
+    "homepage": "https://github.com/SimoesCTT",
+    "support": "amexsimoes@gmail.com"
+  },
+  "classFile": "RiemannApp.ts",
+  "iconFile": "icon.png",
+  "permissions": [
+    {
+      "name": "slashcommand"
+    },
+    {
+      "name": "message.write"
+    },
+    {
+      "name": "user.read"
+    },
+    {
+      "name": "room.read"
+    },
+    {
+      "name": "persistence"
+    },
+    {
+      "name": "api"
+    }
+  ]
+}

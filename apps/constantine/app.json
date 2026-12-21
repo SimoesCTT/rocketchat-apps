@@ -1,0 +1,36 @@
+{
+    "id": "0512d742-99fb-4cae-81bf-24ebabf81743",
+    "name": "Constantine",
+    "nameSlug": "simoesctt-constantine",
+    "version": "0.1.0",
+    "requiredApiVersion": "^1.69.0",
+    "description": "Read-only robot fleet status and fault alerts. Never controls a robot; safety interlocks stay on the robot.",
+    "author": {
+        "name": "Americo Simoes (SimoesCTT)",
+        "homepage": "https://github.com/SimoesCTT",
+        "support": "amexsimoes@gmail.com"
+    },
+    "classFile": "ConstantineApp.ts",
+    "iconFile": "icon.png",
+    "permissions": [
+        {
+            "name": "slashcommand"
+        },
+        {
+            "name": "message.write"
+        },
+        {
+            "name": "user.read"
+        },
+        {
+            "name": "room.read"
+        },
+        {
+            "name": "persistence"
+        },
+        {
+            "name": "api"
+        }
+    ],
+    "implements": []
+}

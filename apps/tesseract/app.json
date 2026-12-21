@@ -1,0 +1,26 @@
+{
+  "id": "0cd7f66b-cd09-4dd0-9d33-618f9746339a",
+  "name": "Tesseract",
+  "nameSlug": "simoesctt-tesseract",
+  "version": "0.1.0",
+  "requiredApiVersion": "^1.69.0",
+  "description": "Offline SQL injection pattern analysis for pasted SQL and URL query strings. Never fetches URLs.",
+  "author": {
+    "name": "Americo Simoes (SimoesCTT)",
+    "homepage": "https://github.com/SimoesCTT",
+    "support": "amexsimoes@gmail.com"
+  },
+  "classFile": "TesseractApp.ts",
+  "iconFile": "icon.png",
+  "permissions": [
+    {
+      "name": "slashcommand"
+    },
+    {
+      "name": "message.write"
+    },
+    {
+      "name": "user.read"
+    }
+  ]
+}

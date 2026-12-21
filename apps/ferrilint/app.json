@@ -1,0 +1,26 @@
+{
+  "id": "a555b3d6-491c-419c-8829-f86ff50ae47d",
+  "name": "ferrilint",
+  "nameSlug": "simoesctt-ferrilint",
+  "version": "0.1.0",
+  "requiredApiVersion": "^1.69.0",
+  "description": "Audit RPM spec files in-channel: permissions, scriptlets, hardening flags and packaging hygiene.",
+  "author": {
+    "name": "Americo Simoes (SimoesCTT)",
+    "homepage": "https://github.com/SimoesCTT",
+    "support": "amexsimoes@gmail.com"
+  },
+  "classFile": "FerrilintApp.ts",
+  "iconFile": "icon.png",
+  "permissions": [
+    {
+      "name": "slashcommand"
+    },
+    {
+      "name": "message.write"
+    },
+    {
+      "name": "user.read"
+    }
+  ]
+}

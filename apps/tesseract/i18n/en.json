@@ -1,0 +1,4 @@
+{
+  "tesseract_cmd_desc": "Offline SQL injection pattern analysis for pasted SQL and URL query strings. Never fetches URLs.",
+  "tesseract_cmd_params": "/tesseract analyze <SQL or URL query string> | /tesseract help"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "0b59c53e-9b69-459e-b841-190d854bde46",
+  "name": "UniC",
+  "nameSlug": "simoesctt-unic",
+  "version": "0.1.0",
+  "requiredApiVersion": "^1.69.0",
+  "description": "Check Uni language snippets in-channel (static, check-only; Rocket.Chat Apps cannot execute host binaries).",
+  "author": {
+    "name": "Americo Simoes (SimoesCTT)",
+    "homepage": "https://github.com/SimoesCTT",
+    "support": "amexsimoes@gmail.com"
+  },
+  "classFile": "UniCApp.ts",
+  "iconFile": "icon.png",
+  "permissions": [
+    {
+      "name": "slashcommand"
+    },
+    {
+      "name": "message.write"
+    },
+    {
+      "name": "user.read"
+    }
+  ]
+}

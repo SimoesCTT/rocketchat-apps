@@ -1,0 +1,22 @@
+{
+  "name": "simoesctt-rocketchat-apps",
+  "version": "0.1.0",
+  "description": "Six SimoesCTT Rocket.Chat Apps: ferrilint, Tesseract, UniC, Riemann, Watchtower, Constantine.",
+  "scripts": {
+    "compile": "for a in ferrilint tesseract riemann watchtower unic constantine; do tsc --noEmit -p apps/$a/tsconfig.json || exit 1; done",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/tests/*.test.js",
+    "package": "for a in ferrilint tesseract riemann watchtower unic constantine; do (cd apps/$a && ../../node_modules/.bin/rc-apps package --no-compile) || exit 1; done"
+  },
+  "keywords": [],
+  "author": "Americo Simoes (SimoesCTT)",
+  "license": "SEE LICENSE IN apps/ferrilint/LICENSE",
+  "devDependencies": {
+    "@rocket.chat/apps-cli": "^1.14.0",
+    "@rocket.chat/apps-engine": "^1.69.0",
+    "@rocket.chat/icons": "^0.38.0",
+    "@rocket.chat/ui-kit": "^0.36.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}

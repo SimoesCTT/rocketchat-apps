@@ -1,0 +1,35 @@
+{
+  "id": "3723ec6d-b682-417e-a21e-fa9ae21412f0",
+  "name": "Watchtower",
+  "nameSlug": "simoesctt-watchtower",
+  "version": "0.1.0",
+  "requiredApiVersion": "^1.69.0",
+  "description": "Linux server health alerts: disk, memory, load and failed services via a secret-authenticated webhook.",
+  "author": {
+    "name": "Americo Simoes (SimoesCTT)",
+    "homepage": "https://github.com/SimoesCTT",
+    "support": "amexsimoes@gmail.com"
+  },
+  "classFile": "WatchtowerApp.ts",
+  "iconFile": "icon.png",
+  "permissions": [
+    {
+      "name": "slashcommand"
+    },
+    {
+      "name": "message.write"
+    },
+    {
+      "name": "user.read"
+    },
+    {
+      "name": "room.read"
+    },
+    {
+      "name": "persistence"
+    },
+    {
+      "name": "api"
+    }
+  ]
+}

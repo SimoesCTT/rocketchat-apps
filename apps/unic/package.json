@@ -1,0 +1,19 @@
+{
+  "name": "simoesctt-unic-rocketchat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Check Uni language snippets in-channel (static, check-only; Rocket.Chat Apps cannot execute host binaries).",
+  "scripts": {
+    "compile": "tsc --noEmit",
+    "package": "rc-apps package --no-compile"
+  },
+  "devDependencies": {
+    "@rocket.chat/apps-engine": "^1.69.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "@rocket.chat/icons": "^0.38.0",
+    "@rocket.chat/ui-kit": "^0.36.1"
+  }
+}
